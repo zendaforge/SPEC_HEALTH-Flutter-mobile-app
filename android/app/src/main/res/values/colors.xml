@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="spec_navy">#FF0A2438</color>
+    <color name="spec_teal">#FF0B6E73</color>
+    <color name="spec_mint">#FFE6F4F3</color>
+    <color name="spec_crimson">#FFC81E2B</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="black">#FF000000</color>
+</resources>
