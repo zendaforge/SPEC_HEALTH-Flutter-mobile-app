@@ -29,7 +29,10 @@ class SpecAuthService extends ChangeNotifier {
   Future<void> _init() async {
     if (firebaseReady) {
       try {
-        await GoogleSignIn.instance.initialize();
+        await GoogleSignIn.instance.initialize(
+          serverClientId:
+              '427678788657-c3bc9m8ebipm367kvkds98nbac81o2ef.apps.googleusercontent.com',
+        );
       } catch (_) {}
       _authSub = FirebaseAuth.instance.authStateChanges().listen((fbUser) {
         if (fbUser != null) {
